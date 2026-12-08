@@ -1,6 +1,6 @@
 <!-- ============================ HEADER ============================ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,35:FFB347,65:7F5AF0,100:2CB1BC&height=230&section=header&text=Tazkir%20Hossain&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Product%20Owner%20%E2%80%A2%20AI%20%26%20Software%20Solutions&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Tazkir Hossain"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,35:FFB347,65:7F5AF0,100:2CB1BC&height=230&section=header&text=Tazkir%20Hossain&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Product%20Owner%20%E2%80%A2%20AI%20and%20Software%20Solutions&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Tazkir Hossain"/>
 </p>
  
 <p align="center">
