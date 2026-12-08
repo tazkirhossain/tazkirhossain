@@ -120,17 +120,8 @@ Today I own an **enterprise IP Telephony Service Provider (IPTSP) platform**. Be
 ## 📊 GitHub Activity
  
 <p align="center">
-  <img src="./profile-summary-card-output/radical/0-profile-details.svg" width="100%" alt="Profile details"/>
-</p>
- 
-<p align="center">
-  <img src="./profile-summary-card-output/radical/3-stats.svg" height="180" alt="GitHub stats"/>
-  <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" height="180" alt="Top languages"/>
-</p>
- 
-<p align="center">
-  <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" height="180" alt="Repos per language"/>
-  <img src="./profile-summary-card-output/radical/4-productive-time.svg" height="180" alt="Most productive time"/>
+  <img src="./profile/stats.svg" height="170" alt="GitHub stats"/>
+  <img src="./profile/top-langs.svg" height="170" alt="Top languages"/>
 </p>
  
 <p align="center">
@@ -161,4 +152,3 @@ I'm always happy to connect with people who are passionate about **technology, p
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB1BC,35:7F5AF0,65:FFB347,100:FF6B6B&height=120&section=footer" width="100%" alt=""/>
 </p>
- 
