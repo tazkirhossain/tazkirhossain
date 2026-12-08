@@ -13,16 +13,35 @@ permissions:
   contents: write
 
 jobs:
-  summary-cards:
+  stats-cards:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate stats and language cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/checkout@v4
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
         with:
-          USERNAME: ${{ github.repository_owner }}
-          UTC_OFFSET: 6
+          card: stats
+          options: show_icons=true&theme=radical&hide_border=true&bg_color=1A1B27&include_all_commits=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: layout=compact&theme=radical&hide_border=true&bg_color=1A1B27&langs_count=8
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update profile cards" || exit 0
+          git pull --rebase
+          git push
 
   contribution-snake:
     runs-on: ubuntu-latest
